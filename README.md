@@ -1,3 +1,5 @@
+![Industrial blue centrifugal booster pumps with IoT sensors and predictive maintenance dashboard](src/render/booster-pumps-pdm-twin.png)
+
 # Building Predictive Maintenance Twin
 
 ![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-yellow?style=flat-square)
@@ -11,19 +13,19 @@ An IoT-driven predictive maintenance and anomaly detection pipeline for critical
 
 ---
 
-##  The Problem & Real-World Value
+## The Problem & Real-World Value
 
-Unplanned downtime in residential condominiums, hospitals, and commercial buildings typically costs **3× more** than scheduled preventive maintenance, while causing resident complaints, service interruptions, and energy waste.
+Unplanned downtime in residential condominiums, hospitals, and commercial buildings typically costs **3x more** than scheduled preventive maintenance, while causing resident complaints, service interruptions, and energy waste.
 
 Instead of building a heavy 3D showcase first, this project prioritizes **operational reliability and ROI**:
 
-* **Early Fault Detection:** Flags abnormal trends (e.g., current spikes, bearing overheating, efficiency drops) before catastrophic equipment failure.
-* **Actionable Alerts:** Focuses on clear diagnostic signals for facility managers rather than forcing non-technical staff to navigate complex 3D software daily.
-* **Optional 3D Context:** Connects to Unreal Engine 5.9 / Datasmith only as an executive visualization and energy retrofit simulation layer.
+- **Early Fault Detection:** Flags abnormal trends (e.g., current spikes, bearing overheating, efficiency drops) before catastrophic equipment failure.
+- **Actionable Alerts:** Focuses on clear diagnostic signals for facility managers rather than forcing non-technical staff to navigate complex 3D software daily.
+- **Optional 3D Context:** Connects to Unreal Engine 5.9 / Datasmith only as an executive visualization and energy retrofit simulation layer.
 
 ---
 
-##  Architecture
+## Architecture
 
 ```text
 [Building Sensors / Telemetry Simulator (MQTT / Python)]
@@ -43,16 +45,17 @@ Instead of building a heavy 3D showcase first, this project prioritizes **operat
 
 ---
 
-##  Repository Structure
+## Repository Structure
 
 ```text
-building-predictive-maintenance-twin/
+smart-building-pdm-twin/
 ├── data/                # Synthetic or anonymized telemetry samples
 ├── docs/                # Architecture diagrams and UI previews
 ├── src/
 │   ├── api/             # FastAPI endpoints & WebSocket stream
 │   ├── ingestion/       # Telemetry simulator / MQTT consumer
-│   └── models/          # Anomaly detection pipeline
+│   ├── models/          # Anomaly detection pipeline
+│   └── render/          # Project renders and visual assets
 ├── .env.example         # Environment variables template
 ├── .gitignore
 ├── docker-compose.yml
@@ -62,14 +65,14 @@ building-predictive-maintenance-twin/
 
 ---
 
-## 🚀 Quick Start (Draft)
+## Quick Start (Draft)
 
 > *Note: Setup steps may change as the pipeline evolves.*
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/ailton-santos/building-predictive-maintenance-twin.git
-   cd building-predictive-maintenance-twin
+   git clone https://github.com/ailton-santos/smart-building-pdm-twin.git
+   cd smart-building-pdm-twin
    ```
 
 2. **Configure environment variables**
@@ -87,7 +90,7 @@ building-predictive-maintenance-twin/
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] Define real-world scope & system architecture (data-first approach)
 - [ ] Implement synthetic telemetry generator (pumps, HVAC, electrical loads)
@@ -99,14 +102,8 @@ building-predictive-maintenance-twin/
 
 ---
 
-## 👤 Author
+## Author
 
 **Ailton José dos Santos (Tom)**  
 Civil, Control & Automation Engineer | AI & Systems Engineer  
 [GitHub](https://github.com/ailton-santos)
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
