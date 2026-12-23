@@ -1,4 +1,4 @@
-![Industrial blue centrifugal booster pumps with IoT sensors and predictive maintenance dashboard](src/render/booster-pumps-pdm-twin.png)
+![Industrial blue centrifugal booster pumps with IoT sensors and predictive maintenance dashboard](src/render/01_overview_pdm.jpg)
 
 # Building Predictive Maintenance Twin
 
