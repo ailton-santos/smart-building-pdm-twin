@@ -1,11 +1,6 @@
 # Building Predictive Maintenance Twin
 
 ![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-yellow?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3.11+-blue?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/3D%20Layer-Unreal%20Engine%205.9%20(Optional)-313131?style=flat-square&logo=unrealengine&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 > **Work in Progress:** This solution is actively under development. Core architecture, telemetry simulation, and anomaly detection workflows are being iteratively refined before field validation and full documentation.
 
@@ -16,7 +11,7 @@ An IoT-driven predictive maintenance and anomaly detection pipeline for critical
 
 ---
 
-## 🎯 The Problem & Real-World Value
+##  The Problem & Real-World Value
 
 Unplanned downtime in residential condominiums, hospitals, and commercial buildings typically costs **3× more** than scheduled preventive maintenance, while causing resident complaints, service interruptions, and energy waste.
 
@@ -28,7 +23,7 @@ Instead of building a heavy 3D showcase first, this project prioritizes **operat
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```text
 [Building Sensors / Telemetry Simulator (MQTT / Python)]
@@ -48,7 +43,7 @@ Instead of building a heavy 3D showcase first, this project prioritizes **operat
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 building-predictive-maintenance-twin/
